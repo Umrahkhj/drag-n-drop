@@ -1,0 +1,48 @@
+[
+  {
+    "id": "2f0c4c4c-12f7-408a-be4f-e8b016b6615d",
+    "title": "User Feedback Survey",
+    "fields": [
+      {
+        "label": "Full Name",
+        "type": "text"
+      },
+      {
+        "label": "Rating",
+        "type": "number"
+      }
+    ],
+    "createdAt": "2026-06-09T08:18:52.508Z"
+  },
+  {
+    "id": "a0ab7185-7af5-4562-a058-f3bef74dbb88",
+    "title": "Employee Feedback Form",
+    "fields": [
+      {
+        "id": "d5b79d53-de38-4d17-b1b7-96b1e874189e",
+        "type": "text",
+        "label": "Employee Name",
+        "placeholder": "Saad Madni",
+        "required": true,
+        "options": []
+      },
+      {
+        "id": "a4fc5df5-9166-4f49-9437-e32ff4a94cdb",
+        "type": "email",
+        "label": "Email",
+        "placeholder": "saadmadni84@gmail.com",
+        "required": false,
+        "options": []
+      },
+      {
+        "id": "e6ef2ad1-16cc-4df1-985a-27bcc986054d",
+        "type": "textarea",
+        "label": "Feedback",
+        "placeholder": "A nice working platform",
+        "required": false,
+        "options": []
+      }
+    ],
+    "createdAt": "2026-06-09T11:19:45.091Z"
+  }
+]
